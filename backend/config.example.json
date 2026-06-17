@@ -1,0 +1,16 @@
+{
+  "Server": {
+    "Port": 8080,
+    "Host": "0.0.0.0"
+  },
+  "Storage": {
+    "ManagedRoot": "%USERPROFILE%\\Desktop\\file",
+    "TempRoot": "%USERPROFILE%\\Desktop\\file\\.temp",
+    "LocalReferenceRoots": [
+      "D:\\LanTransferShared",
+      "C:\\Users\\Public\\Documents"
+    ],
+    "AllowUncLocalReferences": false,
+    "MaxUploadSizeMb": 2048
+  }
+}

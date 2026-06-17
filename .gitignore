@@ -1,0 +1,16 @@
+node_modules/
+**/node_modules/
+
+frontend/dist/
+
+data/
+backend/server.log
+backend/server.err.log
+
+backend/config.json
+config.json
+
+*.log
+*.tmp
+.env
+.env.*
